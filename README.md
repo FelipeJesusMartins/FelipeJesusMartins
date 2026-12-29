@@ -2,6 +2,8 @@
 
 **Desenvolvedor Full Stack na Autotrac** · C#/.NET e Angular · APIs REST e SQL Server · Brasília, DF
 
+💼 Fundador da **BRO-CODE Softwares** · 🥇 3x vencedor de hackathons
+
 🏆 Ex-competidor da Olimpíada do Conhecimento (#09). Construo soluções de software para negócios.
 
 ## 🚀 Projetos em destaque
