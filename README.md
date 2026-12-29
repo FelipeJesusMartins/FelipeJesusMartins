@@ -1,36 +1,47 @@
-<div align="center">
-  <!--<img height="180em" src="https://readme-typing-svg.herokuapp.com?color=%230C8CFF&size=22&center=true&multiline=true&width=570&height=100&lines=Ol%C3%A1%2C+me+chamo+Felipe+Martins;Sou+programador+e+futuro+criador+de+conte%C3%BAdo+!;E+este+%C3%A9+um+resumo+r%C3%A1pido+do+que+fa%C3%A7o"/> -->
-  <a href="https://github.com/FelipeJesusMartins">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=FelipeJesusMartins&show_icons=true&theme=cobalt&include_all_commits=true&count_private=true&locale=pt-br&hide_border=false&custom_title=Estat%C3%ADsticas%20do%20GitHub%20de%20Felipe%20de%20Jesus%20Martins%20%20%E2%AD%90&title_color=FFFFFF&text_color=FFFFFF"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipeJesusMartins&layout=compact&langs_count=8&theme=cobalt&locale=pt-br&custom_title=Linguagens%20mais%20usadas%20%E2%AD%90&title_color=FFFFFF&text_color=FFFFFF"/>
-    <img width="790rem" src="http://github-readme-streak-stats.herokuapp.com/?user=FelipeJesusMartins&theme=tokyonight&date_format=M%20j%5B%2C%20Y%5D&background=193549&stroke=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF&currStreakLabel=FFFFFF&currStreakNum=FFFFFF"/>
-    
-</div>
-<div align="center" style="display: inline_block"><br>
-    <img align="center" alt="Jesus-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-    <img align="center" alt="Jesus-Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-    <img align="center" alt="Jesus-C" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg">
-    <img align="center" alt="Jesus-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-    <img align="center" alt="Jesus-Git" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
-    <img align="center" alt="Jesus-Android" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg">
-    <img align="center" alt="Jesus-DotNetCore" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg">
-    <img align="center" alt="Jesus-Kotlin" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg">
-    <img align="center" alt="Jesus-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-    <img align="center" alt="Jesus-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-    <img align="center" alt="Jesus-Bootstrap" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg">
-    <img align="center" alt="Jesus-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-    <img align="center" alt="Jesus-DotNet" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg">
-    <img align="center" alt="Jesus-NodeJs" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-    <!--<img align="center" alt="Jesus-ReactJs" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">-->
-    <!--<img align="center" alt="Jesus-AngularJs" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg">-->
-    <!--<img align="center" alt="Jesus-VueJs" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg">-->
-</div>
+# Olá, eu sou o Felipe Martins 👋
 
-##
+**Desenvolvedor Full Stack na Autotrac** · C#/.NET e Angular · APIs REST e SQL Server · Brasília, DF
 
-<div align="center"> 
-  <a href="https://www.instagram.com/jesus.mkv/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=black" target="_blank"></a>
-  <a href = "mailto:felipemartins1359@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=black" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/felipe-martins-003266201/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=black" target="_blank"></a>
- 
-</div>
+🏆 Ex-competidor da Olimpíada do Conhecimento (#09). Construo soluções de software para negócios.
+
+## 🚀 Projetos em destaque
+
+| Projeto | Sobre | Stack |
+| --- | --- | --- |
+| [MobiDF AI](https://github.com/FelipeJesusMartins/mobidf-ai) | Inteligência de mobilidade urbana para o Distrito Federal | Next.js · TypeScript · Python |
+| [HealthGo Dashboard](https://github.com/FelipeJesusMartins/healthgo-dashboard) | Teste técnico com ambiente em Docker | Docker Compose |
+| [MyFinVerse](https://github.com/FelipeJesusMartins/MyFinVerse) | Gestão de finanças pessoais | Web |
+| [URI Online Judge](https://github.com/FelipeJesusMartins/URI-Online-Judge) | Soluções de desafios de programação | C# |
+
+## 🛠️ Tecnologias
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## 🎓 Certificação
+
+**Aspire Leaders Program 2026** · Aspire Institute
+40 horas · liderança, pensamento crítico, comunicação e impacto social
+
+## 📊 Atividade
+
+![Sequência de contribuições](https://streak-stats.demolab.com?user=FelipeJesusMartins&theme=tokyonight&hide_border=true)
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/felipe-martins-003266201/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:felipemartins1359@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/jesus.mkv/)
